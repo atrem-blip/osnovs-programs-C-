@@ -1,0 +1,4 @@
+C:\Users\studentcoll\Desktop\практика и указатели\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\studentcoll\Desktop\практика и указатели\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\studentcoll\Desktop\практика и указатели\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\studentcoll\Desktop\практика и указатели\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
