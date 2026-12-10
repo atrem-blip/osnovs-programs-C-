@@ -1,0 +1,475 @@
+{
+  "workType": "practice",
+  "releaseId": "8IYOCG",
+  "student": "Артём Карелин",
+  "group": "9/2-РПО-25/2",
+  "version": "The Grid Edition 2.4.4 · 1.1 · 8IYOCG",
+  "startedAt": "2026-12-10T13:18:19.38397393Z",
+  "updatedAt": "2026-12-10T15:03:30.191996824Z",
+  "tasks": {
+    "1.1": {
+      "code": "\u003cinclude \u003ciostream\u003e\nusing namespace std;\n\nint main() {\nint date[5];\nfor int i = 0;i \u003c 5; ++i) cin == date[i];\n\nint sum = 0;\nint maxinum = date[0];\nint negative = 0;\nconst* p = data;\nwhile(p !=date + 5) {\nsum += *p;\n\nif (*p \u003e maxinum) maxinum = *p;\nif (*p \u003c 0) ++negative;  //ноль не считается отрицательным\n++p                     //переход к следующему адресу\n\n}\n\ncout \u003c\u003c sum \u003c\u003c \" \" \u003c\u003c maxinum \u003c\u003c \" \" \u003c\u003c negative \u003c\u003c end1;\nreturn 0;\n}",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "25729e3b3a77eb00c75bdca0020b257389fb675efb2b0f4089bd9d8a7a92e4dd",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:1: error: expected unqualified-id before '\u003c' token\n    1 | \u003cinclude \u003ciostream\u003e\n      | ^\nmain.cpp: In function 'int main()':\nmain.cpp:6:5: error: expected '(' before 'int'\n    6 | for int i = 0;i \u003c 5; ++i) cin == date[i];\n      |     ^~~\n      |     (\nmain.cpp:6:27: error: 'cin' was not declared in this scope\n    6 | for int i = 0;i \u003c 5; ++i) cin == date[i];\n      |                           ^~~\nmain.cpp:11:8: error: ISO C++ forbids declaration of 'p' with no type [-fpermissive]\n   11 | const* p = data;\n      |        ^\nmain.cpp:11:12: error: 'data' was not declared in this scope; did you mean 'date'?\n   11 | const* p = data;\n      |            ^~~~\n      |            date\nmain.cpp:17:4: error: expected ';' before '}' token\n   17 | ++p                     //переход к следующему адресу\n      |    ^\n      |    ;\n   18 | \n   19 | }\n      | ~   \nmain.cpp:21:1: error: 'cout' was not declared in this scope\n   21 | cout \u003c\u003c sum \u003c\u003c \" \" \u003c\u003c maxinum \u003c\u003c \" \" \u003c\u003c negative \u003c\u003c end1;\n      | ^~~~\nmain.cpp:21:53: error: 'end1' was not declared in this scope\n   21 | cout \u003c\u003c sum \u003c\u003c \" \" \u003c\u003c maxinum \u003c\u003c \" \" \u003c\u003c negative \u003c\u003c end1;\n      |                                                     ^~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "1 -4 7 0 -2\n",
+            "expected": "2 7 2\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 430,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 430,
+        "checkedAt": "2026-12-10T14:53:24.993179882Z"
+      },
+      "updatedAt": "2026-12-10T14:53:25.42439099Z"
+    },
+    "1.2": {
+      "code": "#include \u003ciostream\u003e\nint main() {\n    int a[2][3]{};\n    for(auto\u0026 row:a) \n    for(int\u0026 x:row)   std::cin\u003e\u003ex;\n    int row{},col{},value{}; \n    std::cin\u003e\u003erow\u003e\u003ecol\u003e\u003evalue;\n    // TODO: изменение и суммы\n}\nreturn 0;\n]\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "b3d5e4356886c46ca7ef46265249d113c375af44ba7d80492ddd68debe2a2eb8",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:10:1: error: expected unqualified-id before 'return'\n   10 | return 0;\n      | ^~~~~~\nmain.cpp:11:1: error: expected unqualified-id before ']' token\n   11 | ]\n      | ^\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "1 2 3 4 5 6\n2 1 10\n",
+            "expected": "6 21\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 845,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 845,
+        "checkedAt": "2026-12-10T15:03:29.34618985Z"
+      },
+      "updatedAt": "2026-12-10T15:03:30.191994314Z"
+    },
+    "2.1": {
+      "code": "#include \u003ciostream\u003e\nint twice(int x){return 2*x;}\nint decrease(int x){return x-10;}\nint square(int x){return x*x;}\nint main(){int mode{},x{};std::cin\u003e\u003emode\u003e\u003ex;\n    // TODO: указатель, выбор и вызов\nint main() {\nint mode{}, x{};\nstd::sin \u003e\u003e mode \u003e\u003e x;\nint (*f) (int) = nullptr            //указатели на функцию int (int)\nif (mode == 0) f=tvice;\nelse if (mode == 1) f=decrease;\nelse f = sqare;\nstd::cout \u003c\u003c f(x) std::end1;\nreturn 0;\n}",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "e2ccb58c34456b9aa16f5924d1e9562f3e2476df14cc34cb26c50433d2501b06",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'int main()':\nmain.cpp:7:9: warning: empty parentheses were disambiguated as a function declaration [-Wvexing-parse]\n    7 | int main() {\n      |         ^~\nmain.cpp:7:9: note: remove parentheses to default-initialize a variable\n    7 | int main() {\n      |         ^~\n      |         --\nmain.cpp:7:9: note: or replace parentheses with braces to value-initialize a variable\nmain.cpp:7:12: error: a function-definition is not allowed here before '{' token\n    7 | int main() {\n      |            ^\nmain.cpp:16:2: error: expected '}' at end of input\n   16 | }\n      |  ^\nmain.cpp:5:11: note: to match this '{'\n    5 | int main(){int mode{},x{};std::cin\u003e\u003emode\u003e\u003ex;\n      |           ^\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "1 7\n",
+            "expected": "14\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 840,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 840,
+        "checkedAt": "2026-12-10T14:52:49.125912345Z"
+      },
+      "updatedAt": "2026-12-10T14:52:49.967189305Z"
+    },
+    "2.2": {
+      "code": "#include \u003ciostream\u003e\nint add(int a,int b){return a+b;}\nint sub(int a,int b){return a-b;}\nint mul(int a,int b){return a*b;}\nint main(){int a{},b{},q{};std::cin\u003e\u003ea\u003e\u003eb\u003e\u003eq;\n    // TODO: массив указателей и обработка команд\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "646c4cca710a4e2c3db73a7b9482f6bb8075705967e1a32bbd0b20e84e10dcd4",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "8 3 4\n0 1 2 3\n",
+            "expected": "11\n5\n24\nInvalid\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 840,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Отрицательные",
+            "input": "-4 -5 3\n2 1 0\n",
+            "expected": "20\n1\n-9\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1059,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Одна команда",
+            "input": "0 9 1\n2\n",
+            "expected": "0\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 841,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Ошибки",
+            "input": "1 2 2\n-1 99\n",
+            "expected": "Invalid\nInvalid\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 841,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Повтор",
+            "input": "4 2 3\n1 1 1\n",
+            "expected": "2\n2\n2\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1045,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 4628,
+        "checkedAt": "2026-12-10T14:52:50.023014765Z"
+      },
+      "updatedAt": "2026-12-10T14:52:54.652098062Z"
+    },
+    "3.1": {
+      "code": "#include \u003ciostream\u003e\nbool isEven(int x){return x%2==0;}\nbool isPositive(int x){return x\u003e0;}\nbool isNegative(int x){return x\u003c0;}\nint count(const int* data,int n,bool (*pred)(int)){\n    // TODO\n    return 0;\n}\nint main(){int n{},mode{};std::cin\u003e\u003en\u003e\u003emode;int data[20]{};for(int i=0;i\u003cn;++i)std::cin\u003e\u003edata[i];\n    // TODO: выбрать pred, проверить и вызвать count\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "fb5e5d5aa0a807ed938f1b98fc8118e3e1d0145410e7ce7aaad01a71b7e2790f",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'int count(const int*, int, bool (*)(int))':\nmain.cpp:5:22: warning: unused parameter 'data' [-Wunused-parameter]\n    5 | int count(const int* data,int n,bool (*pred)(int)){\n      |           ~~~~~~~~~~~^~~~\nmain.cpp:5:31: warning: unused parameter 'n' [-Wunused-parameter]\n    5 | int count(const int* data,int n,bool (*pred)(int)){\n      |                           ~~~~^\nmain.cpp:5:40: warning: unused parameter 'pred' [-Wunused-parameter]\n    5 | int count(const int* data,int n,bool (*pred)(int)){\n      |                                 ~~~~~~~^~~~~~~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "6 1\n-4 -3 0 1 2 5\n",
+            "expected": "3\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 841,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Положительные",
+            "input": "5 2\n-1 0 3 4 -8\n",
+            "expected": "2\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1050,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Отрицательные",
+            "input": "4 3\n-2 -3 0 9\n",
+            "expected": "2\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 843,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Пустой",
+            "input": "0 1\n",
+            "expected": "0\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1053,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Неверный режим",
+            "input": "2 9\n1 2\n",
+            "expected": "Invalid\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 849,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 4637,
+        "checkedAt": "2026-12-10T14:52:54.699672665Z"
+      },
+      "updatedAt": "2026-12-10T14:52:59.337923248Z"
+    },
+    "3.2": {
+      "code": "#include \u003ciostream\u003e\nint plus3(int x)\n{\nreturn x+3;\n}\nint negate(int x)\n{\nreturn -x;\n}\nint square(int x){\nreturn x*x;\n}\nvoid transform(int* data,int n,int (*op)(int)){\n    // TODO\n}\nint main(){\nint n{},mode{};\nstd::cin\u003e\u003en\u003e\u003emode;\nint data[20]{};\nfor(int i=0;i\u003cn;++i)\nstd::cin\u003e\u003edata[i];\n    // TODO: выбор и вывод\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "ce27948c75545bbf04df3e48700070fa4a8d204c690aa88c827d4d22d4dc8c8d",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'void transform(int*, int, int (*)(int))':\nmain.cpp:13:21: warning: unused parameter 'data' [-Wunused-parameter]\n   13 | void transform(int* data,int n,int (*op)(int)){\n      |                ~~~~~^~~~\nmain.cpp:13:30: warning: unused parameter 'n' [-Wunused-parameter]\n   13 | void transform(int* data,int n,int (*op)(int)){\n      |                          ~~~~^\nmain.cpp:13:38: warning: unused parameter 'op' [-Wunused-parameter]\n   13 | void transform(int* data,int n,int (*op)(int)){\n      |                                ~~~~~~^~~~~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "4 1\n-2 0 3 9\n",
+            "expected": "1 3 6 12\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1048,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Смена знака",
+            "input": "3 2\n-7 0 5\n",
+            "expected": "7 0 -5\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 843,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Квадрат",
+            "input": "3 3\n-100 0 10\n",
+            "expected": "10000 0 100\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1051,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Неверный режим",
+            "input": "3 -1\n1 2 3\n",
+            "expected": "Invalid\n1 2 3\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 847,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Один",
+            "input": "1 1\n100\n",
+            "expected": "103\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1051,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 4842,
+        "checkedAt": "2026-12-10T14:52:59.389000645Z"
+      },
+      "updatedAt": "2026-12-10T14:53:04.232135194Z"
+    },
+    "4.1": {
+      "code": "#include \u003ciostream\u003e\nint smaller(int a,int b){return a\u003cb?a:b;}\nint larger(int a,int b){return a\u003eb?a:b;}\nint distance(int a,int b){return a\u003eb?a-b:b-a;}\nint (*selectOp(int mode))(int,int){\n    // TODO\n    return nullptr;\n}\nint main(){int mode{},a{},b{};std::cin\u003e\u003emode\u003e\u003ea\u003e\u003eb;\n    // TODO: получить указатель и вызвать\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "400606bdd87f5ad22cede89785cc2e0a0d1bbfbf85c284463c4f01bad128c088",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'int (* selectOp(int))(int, int)':\nmain.cpp:5:20: warning: unused parameter 'mode' [-Wunused-parameter]\n    5 | int (*selectOp(int mode))(int,int){\n      |                ~~~~^~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "3 -8 5\n",
+            "expected": "13\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1053,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Минимум",
+            "input": "1 7 -5\n",
+            "expected": "-5\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 846,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Максимум",
+            "input": "2 -9 -1\n",
+            "expected": "-1\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1059,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Неверный режим",
+            "input": "0 1 2\n",
+            "expected": "Invalid\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1049,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Границы",
+            "input": "3 100 -100\n",
+            "expected": "200\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1048,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 5057,
+        "checkedAt": "2026-12-10T14:53:04.291555096Z"
+      },
+      "updatedAt": "2026-12-10T14:53:09.349282859Z"
+    },
+    "4.2": {
+      "code": "#include \u003ciostream\u003e\nusing Operation = int (*)(int);\nint absolute(int x){return x\u003c0?-x:x;}\nint doubleValue(int x){return 2*x;}\nint clampValue(int x){return x\u003c0?0:(x\u003e50?50:x);}\nOperation selectOp(int mode){\n    // TODO: массив и возврат адреса\n    return nullptr;\n}\nint aggregate(const int* data,int n,Operation op){\n    // TODO: обход и callback\n    return 0;\n}\nint main(){int n{},mode{};std::cin\u003e\u003en\u003e\u003emode;int data[20]{};for(int i=0;i\u003cn;++i)std::cin\u003e\u003edata[i];\n    // TODO: выбор, проверка и вывод\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "ccd244dffcb92bb95aa89b45680fe98ca7a4962ff14627f8791fe74ffa908426",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'int (* selectOp(int))(int)':\nmain.cpp:6:24: warning: unused parameter 'mode' [-Wunused-parameter]\n    6 | Operation selectOp(int mode){\n      |                    ~~~~^~~~\nmain.cpp: In function 'int aggregate(const int*, int, Operation)':\nmain.cpp:10:26: warning: unused parameter 'data' [-Wunused-parameter]\n   10 | int aggregate(const int* data,int n,Operation op){\n      |               ~~~~~~~~~~~^~~~\nmain.cpp:10:35: warning: unused parameter 'n' [-Wunused-parameter]\n   10 | int aggregate(const int* data,int n,Operation op){\n      |                               ~~~~^\nmain.cpp:10:47: warning: unused parameter 'op' [-Wunused-parameter]\n   10 | int aggregate(const int* data,int n,Operation op){\n      |                                     ~~~~~~~~~~^~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "5 3\n-8 0 10 55 100\n",
+            "expected": "110\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 839,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Модуль",
+            "input": "4 1\n-5 0 6 -1\n",
+            "expected": "12\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1048,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Удвоение",
+            "input": "3 2\n-4 3 7\n",
+            "expected": "12\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 851,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Неверный режим",
+            "input": "2 4\n3 5\n",
+            "expected": "Invalid\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1053,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Границы",
+            "input": "4 3\n-100 0 50 51\n",
+            "expected": "100\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1052,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 4845,
+        "checkedAt": "2026-12-10T14:53:09.400986406Z"
+      },
+      "updatedAt": "2026-12-10T14:53:14.247105317Z"
+    }
+  }
+}
