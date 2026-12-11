@@ -1,0 +1,239 @@
+{
+  "workType": "practice",
+  "releaseId": "MDBN9H",
+  "student": "Карелин Артём",
+  "group": "9/2-РПО-25/2",
+  "version": "The Grid Edition 2.4.5 · 2.0 · MDBN9H",
+  "startedAt": "2026-12-11T14:15:49.120187557Z",
+  "updatedAt": "2026-12-11T15:09:16.133076134Z",
+  "tasks": {
+    "1.1": {
+      "code": "#include \u003ciostream\nusing namespace std;\n\nint main(){\nint x;\nint delta;\ncim \u003e\u003e x \u003e\u003e delta;\n\nint* p = nullptr;      //указатель обьявлен и сразу безопасно обнулён\np = \u0026x;                // связываем р с живой переменной х;\n*p += delta            //  изменяем x  через разыменование p;\np = nullptr;           // отсоединяем p-x сохраняет новое значение\n\ncout \u003c\u003c x \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '/n';\nreturn 0;\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "4914eb2187f4e81b7fba27032f6ffd17f0a2d5a2f104a5334c12036f2f8c0fab",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:19: error: missing terminating '\u003e' character\n    1 | #include \u003ciostream\n      |                   ^\nmain.cpp:14:39: warning: multi-character character constant [-Wmultichar]\n   14 | cout \u003c\u003c x \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '/n';\n      |                                       ^~~~\nmain.cpp: In function 'int main()':\nmain.cpp:7:1: error: 'cim' was not declared in this scope\n    7 | cim \u003e\u003e x \u003e\u003e delta;\n      | ^~~\nmain.cpp:11:12: error: expected ';' before 'p'\n   11 | *p += delta            //  изменяем x  через разыменование p;\n      |            ^\n      |            ;\n   12 | p = nullptr;           // отсоединяем p-x сохраняет новое значение\n      | ~           \n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "15 -3\n",
+            "expected": "12 1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 844,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 844,
+        "checkedAt": "2026-12-11T14:32:31.961353087Z"
+      },
+      "updatedAt": "2026-12-11T14:32:32.80577384Z"
+    },
+    "1.2": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\nint main() {\n    int saved = 0;\n    int* p = nullptr;\n    {\n        int local{};\n        std::cin \u003e\u003e local;\n        p = \u0026local;\n    }\n    saved = *p;\n    p = nullptr;\n    std::cout \u003c\u003c saved \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "updatedAt": "0001-01-01T00:00:00Z"
+    },
+    "2.1": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\nint main() {\n    int delta{};\n    std::cin \u003e\u003e delta;\n    int* p = new int;\n    \n    *p += delta;\n    std::cout \u003c\u003c *p \u003c\u003c '\\n';\n    p = nullptr;\n    \n    delete p;\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "77a717abb4d0099f1b4bbd2ed51b3a36e505fd0132685ba1e82268f4c22259cd",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all defects before removing this line and running.\"\n    1 | #error \"Fix all defects before removing this line and running.\"\n      |  ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "7\n",
+            "expected": "7\n1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 704,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 704,
+        "checkedAt": "2026-12-11T15:08:02.086064548Z"
+      },
+      "updatedAt": "2026-12-11T15:08:02.790856381Z"
+    },
+    "2.2": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\nint main() {\n    int a{}, b{};\n    std::cin \u003e\u003e a \u003e\u003e b;\n    int* p = new int{a};\n    std::cout \u003c\u003c *p \u003c\u003c ' ';\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n    p = new int{b};\n    std::cout \u003c\u003c *p \u003c\u003c ' ';\n    delete p;\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "32932c63e1a69c17251f24290839dce8a88a6f94077ce3868eaa5b81ccf45a40",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all defects before removing this line and running.\"\n    1 | #error \"Fix all defects before removing this line and running.\"\n      |  ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "4 9\n",
+            "expected": "4 1\n9 1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 855,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 855,
+        "checkedAt": "2026-12-11T14:48:04.739524546Z"
+      },
+      "updatedAt": "2026-12-11T14:48:05.595314027Z"
+    },
+    "2.3": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\n\nint main() {\n    int n{}, delta{};\n    std::cin \u003e\u003e n \u003e\u003e delta;\n    int* first = new int{n};\n    int* second = first;\n    delete first;\n    \n    first = nullptr;\n    *second += delta;\n    std::cout \u003c\u003c *second \u003c\u003c '\\n';\n    delete second;\n    std::cout \u003c\u003c (first == nullptr) \u003c\u003c ' '\u003c\u003c (second == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "7d5b19b2d4a1cba250cebb982ed0c53ed1716aa98180a93ad035136d16d34226",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all defects before removing this line and running.\"\n    1 | #error \"Fix all defects before removing this line and running.\"\n      |  ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "5 7\n",
+            "expected": "12\n1 1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 852,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 852,
+        "checkedAt": "2026-12-11T14:40:51.981723737Z"
+      },
+      "updatedAt": "2026-12-11T14:40:52.834030846Z"
+    },
+    "3.1": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\n\nint main() {\n    int a{}, b{}, mode{}, delta{};\n    std::cin \u003e\u003e a \u003e\u003e b \u003e\u003e mode \u003e\u003e delta;\n    \n    int* p = nullptr;\n    if (mode == 1) p = \u0026a;\n    if (mode == 2) p = \u0026b;\n    *p += delta;\n    delete p;\n    p = nullptr;\n    std::cout \u003c\u003c a \u003c\u003c ' ' \u003c\u003c b \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\nreturn 0;\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "a6767a8c7c6c88e3dc2e29f291209447c47e9e8e447d2b67cfae5efcbbe0d145",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all defects before removing this line and running.\"\n    1 | #error \"Fix all defects before removing this line and running.\"\n      |  ^~~~~\nmain.cpp:16:1: error: expected unqualified-id before 'return'\n   16 | return 0;\n      | ^~~~~~\nmain.cpp:17:1: error: expected declaration before '}' token\n   17 | }\n      | ^\n",
+        "cases": [
+          {
+            "name": "Первый",
+            "input": "10 20 1 3\n",
+            "expected": "13 20 1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 640,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 640,
+        "checkedAt": "2026-12-11T14:37:40.874684062Z"
+      },
+      "updatedAt": "2026-12-11T14:37:41.51492075Z"
+    },
+    "3.2": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\nint* createNumber(int value) {\n    int local = value;\n    return \u0026local;\n}\nint main() {\n    int value{};\n    std::cin \u003e\u003e value;\n    int* p = createNumber(value);\n    delete p;\n    std::cout \u003c\u003c *p \u003c\u003c '\\n';\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "9951ca4785cb5c47f588af17d76561c22a69076d165ee84fd446fcd828b62a34",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all defects before removing this line and running.\"\n    1 | #error \"Fix all defects before removing this line and running.\"\n      |  ^~~~~\nmain.cpp: In function 'int* createNumber(int)':\nmain.cpp:5:12: warning: address of local variable 'local' returned [-Wreturn-local-addr]\n    5 |     return \u0026local;\n      |            ^~~~~~\nmain.cpp:4:9: note: declared here\n    4 |     int local = value;\n      |         ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "14\n",
+            "expected": "14\n1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 843,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 843,
+        "checkedAt": "2026-12-11T14:47:35.695850772Z"
+      },
+      "updatedAt": "2026-12-11T14:47:36.539902375Z"
+    },
+    "3.3": {
+      "code": "#error \"Fix all defects before removing this line and running.\"\n#include \u003ciostream\u003e\nint* createCounter(int start) {\n    int* p = new int{start};\n    if (start \u003c 0) return nullptr;\n    return p;\n}\nbool increase(int* p) {\n    ++*p;\n    return true;\n}\nint main() {\n    int start{};\n    std::cin \u003e\u003e start;\n    int* p = createCounter(start);\n    if (increase(p)) std::cout \u003c\u003c *p \u003c\u003c '\\n';\n    else std::cout \u003c\u003c \"Invalid\\n\";\n    p = nullptr;\n    delete p;\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "6b7a7e9d63ec8afe09bc4024b9456f6595d7184383786d7a77c3e8c8d1b4ff5b",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all defects before removing this line and running.\"\n    1 | #error \"Fix all defects before removing this line and running.\"\n      |  ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "9\n",
+            "expected": "10\n1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 1049,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 1049,
+        "checkedAt": "2026-12-11T15:09:15.082878244Z"
+      },
+      "updatedAt": "2026-12-11T15:09:16.133075924Z"
+    },
+    "3.4": {
+      "code": "\n#include \u003ciostream\u003e\nint main() {\n    int x{}, mode{};\n    std::cin \u003e\u003e x \u003e\u003e mode;\n    \n    int* p = new int{x};\n    \n    if (mode != 1) {\n    *p* = 2;\n    std::cout \u003c\u003c *p \u003c\u003c '/n'\n    } else {\n    std::cout \u003c\u003c \"Canselled/n\";\n    }\n    delete p;\n    n = nallptr;\n    std::cout \u003c\u003c (p = nullptr) \u003c\u003c \"/n\";\n    \n    return 0;\n    }  ",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "7e8509831c015d0d46f989583e8da06a40a5d4e54213453d3de2fb2f913bb75a",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:11:24: warning: multi-character character constant [-Wmultichar]\n   11 |     std::cout \u003c\u003c *p \u003c\u003c '/n'\n      |                        ^~~~\nmain.cpp: In function 'int main()':\nmain.cpp:10:9: error: expected primary-expression before '=' token\n   10 |     *p* = 2;\n      |         ^\nmain.cpp:11:28: error: expected ';' before '}' token\n   11 |     std::cout \u003c\u003c *p \u003c\u003c '/n'\n      |                            ^\n      |                            ;\n   12 |     } else {\n      |     ~                       \nmain.cpp:16:5: error: 'n' was not declared in this scope\n   16 |     n = nallptr;\n      |     ^\nmain.cpp:16:9: error: 'nallptr' was not declared in this scope; did you mean 'nullptr_t'?\n   16 |     n = nallptr;\n      |         ^~~~~~~\n      |         nullptr_t\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "12 1\n",
+            "expected": "24\n1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 860,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 860,
+        "checkedAt": "2026-12-11T15:04:47.654737839Z"
+      },
+      "updatedAt": "2026-12-11T15:04:48.515500023Z"
+    }
+  }
+}
