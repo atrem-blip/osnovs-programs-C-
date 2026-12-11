@@ -1,0 +1,55 @@
+﻿  ConsoleApplication1.cpp
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(13,10): error C2039: "cout": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(13,10): error C2065: cout: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(14,10): error C2039: "cin": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(14,10): error C2065: cin: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(16,10): error C2039: "cout": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(16,10): error C2065: cout: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(17,10): error C2039: "cin": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(17,10): error C2065: cin: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(19,10): error C2039: "cout": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(19,10): error C2065: cout: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(20,10): error C2039: "cin": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(20,10): error C2065: cin: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(32,21): error C2065: multiply: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(35,21): error C2065: divide: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(38,14): error C2039: "cout": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(38,14): error C2065: cout: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(38,73): error C2039: "endl": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(38,73): error C2065: endl: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(42,10): error C2039: "cout": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(42,10): error C2065: cout: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(42,74): error C2039: "endl": не является членом "std".
+      C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\predefined C++ types (compiler internal)(357,11):
+       см. объявление "std"
+  
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(42,74): error C2065: endl: необъявленный идентификатор
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(48,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Users\studentcoll\Desktop\конкулятор 2\ConsoleApplication1\ConsoleApplication1.cpp(52,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
