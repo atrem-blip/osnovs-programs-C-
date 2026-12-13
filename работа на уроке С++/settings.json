@@ -1,0 +1,5 @@
+{
+  "autoDocstring.docstringFormat": "google",
+  "autoDocstring.customTemplatePath": ".vscode/docstring.mustache"
+  "autoDocstring.startOnNewLine": true
+}
