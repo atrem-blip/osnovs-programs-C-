@@ -1,8 +1,0 @@
-[tool.ruff.lint]
-select = ["E", "F", "D"]
-
-[tool.ruff.lint.pydocstyle]
-convention = "google"
-
-[tool.ruff.lint.per-file-ignores]
-"tests/*" = ["D"]
