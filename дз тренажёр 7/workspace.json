@@ -1,0 +1,431 @@
+{
+  "workType": "homework",
+  "releaseId": "2L8J9J",
+  "student": "Артём Карелин",
+  "group": "9/2-РПО-25/2",
+  "version": "The Grid Edition 2.4.6 · 1.0 · 2L8J9J",
+  "startedAt": "2026-12-12T08:49:26.918448515Z",
+  "updatedAt": "2026-12-13T09:25:48.42165675Z",
+  "tasks": {
+    "1.1": {
+      "code": "#include \u003ciostream\u003e\n\nint main() {\n    int a{}, b{}, mode{};\n    std::cin \u003e\u003e a \u003e\u003e b \u003e\u003e mode;\n    int* p = nullptr;\n    \n    // TODO 1: select a living object.\n    if (mode == 1) {\n    p = \u0026a;\n    } else if (mode == 2) {\n    p = \u0026b;\n    }\n    \n    // TODO 2: change its value if selected.\n    if (p != nullptr) {\n    (*p) += 1;\n    }\n    // TODO 3: disconnect p.\n    p = nullptr;\n    \n    std::cout \u003c\u003c a \u003c\u003c ' ' \u003c\u003c b \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "285f3bee77804e63f2d405878724d9f28637234c771997fc63135137d2817e59",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "10 20 2\n",
+            "expected": "10 25 1\n",
+            "actual": "10 21 1\n",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1059,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Сценарий 2",
+            "input": "10 20 1\n",
+            "expected": "15 20 1\n",
+            "actual": "11 20 1\n",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1069,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Сценарий 3",
+            "input": "-100 100 0\n",
+            "expected": "-100 100 1\n",
+            "actual": "-100 100 1\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1049,
+            "message": "Проверка задания пройдена."
+          },
+          {
+            "name": "Сценарий 4",
+            "input": "0 0 3\n",
+            "expected": "0 0 1\n",
+            "actual": "0 0 1\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 844,
+            "message": "Проверка задания пройдена."
+          },
+          {
+            "name": "Сценарий 5",
+            "input": "100 -100 1\n",
+            "expected": "105 -100 1\n",
+            "actual": "101 -100 1\n",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1045,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 5068,
+        "checkedAt": "2026-12-13T08:47:08.976179141Z"
+      },
+      "updatedAt": "2026-12-13T08:47:14.045236231Z"
+    },
+    "1.2": {
+      "code": "#include \u003ciostream\u003e\nbool adjust(int* p, int delta) {\n    // TODO: check p and change the object.\n     if (p == nullptr)\n    return false;\n}\nint main() {\n    int x{}, delta{}, connected{};\n    std::cin \u003e\u003e x \u003e\u003e delta \u003e\u003e connected;\n    int* p = connected == 1 ? \u0026x : nullptr;\n    \n    bool ok = adjust(p, delta);\n    \n    p = nullptr;\n    std::cout \u003c\u003c ok \u003c\u003c ' ' \u003c\u003c x \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "903408244e736bf7fdc3616f5aa53cd394873d3aef85c833b4cc8de8cc147837",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'bool adjust(int*, int)':\nmain.cpp:2:25: warning: unused parameter 'delta' [-Wunused-parameter]\n    2 | bool adjust(int* p, int delta) {\n      |                     ~~~~^~~~~\nmain.cpp:6:1: warning: control reaches end of non-void function [-Wreturn-type]\n    6 | }\n      | ^\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "12 -4 1\n",
+            "expected": "1 8 1\n",
+            "actual": "0 12 1\n",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1046,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Сценарий 2",
+            "input": "12 -4 0\n",
+            "expected": "0 12 1\n",
+            "actual": "0 12 1\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 836,
+            "message": "Проверка задания пройдена."
+          },
+          {
+            "name": "Сценарий 3",
+            "input": "0 0 1\n",
+            "expected": "1 0 1\n",
+            "actual": "0 0 1\n",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1045,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Сценарий 4",
+            "input": "-100 -100 1\n",
+            "expected": "1 -200 1\n",
+            "actual": "0 -100 1\n",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 837,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Сценарий 5",
+            "input": "100 100 0\n",
+            "expected": "0 100 1\n",
+            "actual": "0 100 1\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1047,
+            "message": "Проверка задания пройдена."
+          }
+        ],
+        "durationMs": 4813,
+        "checkedAt": "2026-12-13T08:50:43.354027016Z"
+      },
+      "updatedAt": "2026-12-13T08:50:48.167478984Z"
+    },
+    "1.3": {
+      "code": "#include \u003ciostream\u003e\n\nint main() {\n    int initial{}, delta{};\n    std::cin \u003e\u003e initial \u003e\u003e delta;\n    int* owner = nullptr;\n    \n       ower = new int(initail)                      // TODO 1: create a dynamic int.\n       *owner += delta;                    // TODO 2: update its value and print it.\n         std::cout \u003c\u003c *owner \u003c\u003c ' ';                   \n                        \n         delete owner               // TODO 3: release the object and reset owner.\n         owner = nullptr\n         \n    std::cout \u003c\u003c (owner == nullptr) \u003c\u003c '\\n';\n    \n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "25326438992f7adbadc5e5e3b1037481f83f19c22aebb3886d01be2195db448c",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp: In function 'int main()':\nmain.cpp:8:8: error: 'ower' was not declared in this scope; did you mean 'owner'?\n    8 |        ower = new int(initail)                      // TODO 1: create a dynamic int.\n      |        ^~~~\n      |        owner\nmain.cpp:8:23: error: 'initail' was not declared in this scope; did you mean 'initial'?\n    8 |        ower = new int(initail)                      // TODO 1: create a dynamic int.\n      |                       ^~~~~~~\n      |                       initial\nmain.cpp:12:22: error: expected ';' before 'owner'\n   12 |          delete owner               // TODO 3: release the object and reset owner.\n      |                      ^\n      |                      ;\n   13 |          owner = nullptr\n      |          ~~~~~        \n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "8 3\n",
+            "expected": "11\n1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 837,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 837,
+        "checkedAt": "2026-12-13T09:00:01.267459005Z"
+      },
+      "updatedAt": "2026-12-13T09:00:02.105318393Z"
+    },
+    "2.1": {
+      "code": "// Исследуемая программа (прочитайте, не копируйте в решение):\n    /*\n#include \u003ciostream\u003e\nint main() {\n    int variant{}; \n    std::cin \u003e\u003e variant;\n    \n    int x = 10;\n    int* p = \u0026x;\n    int* q = p;\n    if (variant == 1) *p += 2;\n    if (variant == 2) *q -= 3;\n    \n    p = nullptr;\n    if (variant == 3) *q = 0;\n    std::cout \u003c\u003c x \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c ' ' \u003c\u003c *q \u003c\u003c '\\n';\n    q = nullptr;\n}\n*/\n#include \u003ciostream\u003e\n\nint main() {\n    int variant{};\n    std::cin \u003e\u003e variant;\n    // TODO: write predicted values for variant 1, 2 or 3.\n    // Use if / else if / else and std::cout.\n    // Explanation in Russian: ...\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "143da17bda3ebd2c5e774079140f361f3407f0638f43511d043333c30cf5ca35",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Открытый пример",
+            "input": "1\n",
+            "expected": "12 1 12\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1058,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Вариант 2",
+            "input": "2\n",
+            "expected": "7 1 7\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 846,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Вариант 3",
+            "input": "3\n",
+            "expected": "0 1 0\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1047,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 2952,
+        "checkedAt": "2026-12-13T09:04:04.946861388Z"
+      },
+      "updatedAt": "2026-12-13T09:04:07.899371917Z"
+    },
+    "2.2": {
+      "code": "// Исследуемая программа (прочитайте, не копируйте в решение):\n    /*\n#include \u003ciostream\u003e\nvoid tune(int* p, int mode) {\n    if (p == nullptr) return;\n    if (mode == 1) *p += 4;\n    if (mode == 2) *p *= 2;\n    p = nullptr;\n}\nint main() {\n    int variant{}; s\n    td::cin \u003e\u003e variant;\n    int x = 6;\n    int* view = variant == 3 ? nullptr : \u0026x;\n    tune(view, variant);\n    std::cout \u003c\u003c x \u003c\u003c ' ' \u003c\u003c (view == nullptr) \u003c\u003c ' ' \u003c\u003c (view != nullptr) \u003c\u003c '\\n';\n    view = nullptr;\n}\n*/\n#include \u003ciostream\u003e\nint main() {\n    int variant{};\n    std::cin \u003e\u003e variant;\n    // TODO: write predicted values for variant 1, 2 or 3.\n    // Use if / else if / else and std::cout.\n    // Explanation in Russian: ...\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "3af6484f1163e12d652bf81082b3cea2c3819e3056325c4dfcc5860985f43247",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Открытый пример",
+            "input": "1\n",
+            "expected": "10 0 1\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1056,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Вариант 2",
+            "input": "2\n",
+            "expected": "12 0 1\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1051,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Вариант 3",
+            "input": "3\n",
+            "expected": "6 1 0\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 845,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 2953,
+        "checkedAt": "2026-12-13T09:05:05.609627175Z"
+      },
+      "updatedAt": "2026-12-13T09:05:08.563150545Z"
+    },
+    "2.3": {
+      "code": "// Исследуемая программа (прочитайте, не копируйте в решение):\n    /*\n#include \u003ciostream\u003e\n\nint main() {\n    int variant{}; std::cin \u003e\u003e variant;\n    int* owner = new int{5};\n    int* view = owner;\n    if (variant == 1) *view += 7;\n    if (variant == 2) *owner -= 9;\n    if (variant == 3) *view = 0;\n    int saved = *owner;\n    view = nullptr;\n    delete owner;\n    owner = nullptr;\n    std::cout \u003c\u003c saved \u003c\u003c ' ' \u003c\u003c (owner == nullptr) \u003c\u003c ' ' \u003c\u003c (view == nullptr) \u003c\u003c '\\n';\n}\n*/\n#include \u003ciostream\u003e\n\nint main() {\n    int variant{};\n    std::cin \u003e\u003e variant;\n    // TODO: write predicted values for variant 1, 2 or 3.\n    // Use if / else if / else and std::cout.\n    // Explanation in Russian: ...\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "c8b23af520fbc508084b3be669b6c5d7a59d9c8fb5143af86bd316f38d52115f",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Открытый пример",
+            "input": "1\n",
+            "expected": "12 1 1\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 865,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Вариант 2",
+            "input": "2\n",
+            "expected": "-4 1 1\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 1061,
+            "message": "Расхождение с тестовым результатом."
+          },
+          {
+            "name": "Вариант 3",
+            "input": "3\n",
+            "expected": "0 1 1\n",
+            "actual": "",
+            "stderr": "",
+            "passed": false,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 851,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 2778,
+        "checkedAt": "2026-12-13T09:06:36.722309761Z"
+      },
+      "updatedAt": "2026-12-13T09:06:39.501486036Z"
+    },
+    "3.1": {
+      "code": "#error \"Fix all errors before removing this line\"\n#include \u003ciostream\u003e\nint main() {\n    int x{}, delta{};\n    std::cin \u003e\u003e x \u003e\u003e delta;\n    int* p = nullptr;\n    *p += delta;\n    p = \u0026x;\n    delete p;\n    std::cout \u003c\u003c x \u003c\u003c ' ' \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "dbbd162f2c7c0c7a324b0f2db4120372154c4a0617e8b68ae04b2521ad100643",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all errors before removing this line\"\n    1 | #error \"Fix all errors before removing this line\"\n      |  ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "9 -5\n",
+            "expected": "4 1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 845,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 845,
+        "checkedAt": "2026-12-13T09:08:01.256858098Z"
+      },
+      "updatedAt": "2026-12-13T09:08:02.103096252Z"
+    },
+    "3.2": {
+      "code": "#error \"Fix all errors before removing this line\"\n#include \u003ciostream\u003e\n\nint main() {\n    int a{}, b{};\n    std::cin \u003e\u003e a \u003e\u003e b;\n    int* p = new int{a};\n    \n    int* q = p;\n    \n    p = new int{b};\n    delete q;\n    std::cout \u003c\u003c *q \u003c\u003c ' ' \u003c\u003c *p \u003c\u003c '\\n';\n    q = nullptr;\n    p = nullptr;\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c ' ' \u003c\u003c (q == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "e62f89bcc2b999cd50d0c30c7c0e0cd84b5244863bca25b67c7837231ffdaf78",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:1:2: error: #error \"Fix all errors before removing this line\"\n    1 | #error \"Fix all errors before removing this line\"\n      |  ^~~~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "4 8\n",
+            "expected": "4 8\n1 1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 839,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 839,
+        "checkedAt": "2026-12-13T09:07:56.687695805Z"
+      },
+      "updatedAt": "2026-12-13T09:07:57.527652045Z"
+    },
+    "3.3": {
+      "code": "#include \u003ciostream\u003e\np == nullptr(1)\nint* create(int value) {\n    if (value \u003c 0) return nullptr;\n    int local = value;\n    return \u0026local;\n}\nbool addTwo(int* p) {\n    *p += 2;\n    return true;\n}\nint main() {\n    int value{}; std::cin \u003e\u003e value;\n    int* p = create(value);\n    if (addTwo(p)) std::cout \u003c\u003c *p \u003c\u003c '\\n';\n    else std::cout \u003c\u003c \"Invalid\\n\";\n    p == nullptr(9);\n    \n    p = nullptr;\n    std::cout \u003c\u003c (p == nullptr) \u003c\u003c '\\n';\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Есть расхождения в тестовом сценарии.",
+        "codeHash": "4e9407633513d726307eacd1bb57c7246e47e3c79bbae0f3a51352c12ca5d0b3",
+        "compiler": "rinzler",
+        "standard": "C++20 / GCC 15",
+        "compilation": "main.cpp:2:1: error: 'p' does not name a type\n    2 | p == nullptr(1)\n      | ^\nmain.cpp: In function 'int main()':\nmain.cpp:14:14: error: 'create' was not declared in this scope\n   14 |     int* p = create(value);\n      |              ^~~~~~\nmain.cpp:17:17: error: expression cannot be used as a function\n   17 |     p == nullptr(9);\n      |          ~~~~~~~^~~\n",
+        "cases": [
+          {
+            "name": "Пример",
+            "input": "7\n",
+            "expected": "9\n1\n",
+            "actual": "",
+            "stderr": "Rinzler status 6",
+            "passed": false,
+            "exit": -1,
+            "expectedExit": 0,
+            "durationMs": 840,
+            "message": "Расхождение с тестовым результатом."
+          }
+        ],
+        "durationMs": 840,
+        "checkedAt": "2026-12-13T09:25:47.580411749Z"
+      },
+      "updatedAt": "2026-12-13T09:25:48.42165637Z"
+    }
+  }
+}
